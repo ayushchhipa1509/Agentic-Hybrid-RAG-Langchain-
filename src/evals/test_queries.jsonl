@@ -1,0 +1,3 @@
+{"question": "What is the main policy described in the uploaded documents?", "expected_behavior": "answer_with_citations"}
+{"question": "What exact keywords appear near the installation steps?", "expected_behavior": "keyword_retrieval"}
+{"question": "What is not present in these documents?", "expected_behavior": "insufficient_evidence"}
